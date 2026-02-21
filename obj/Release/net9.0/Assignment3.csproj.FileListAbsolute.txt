@@ -1,0 +1,14 @@
+D:\C Sharp\Assignment3\bin\Release\net9.0\Assignment3.exe
+D:\C Sharp\Assignment3\bin\Release\net9.0\Assignment3.deps.json
+D:\C Sharp\Assignment3\bin\Release\net9.0\Assignment3.runtimeconfig.json
+D:\C Sharp\Assignment3\bin\Release\net9.0\Assignment3.dll
+D:\C Sharp\Assignment3\bin\Release\net9.0\Assignment3.pdb
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.GeneratedMSBuildEditorConfig.editorconfig
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.AssemblyInfoInputs.cache
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.AssemblyInfo.cs
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.csproj.CoreCompileInputs.cache
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.dll
+D:\C Sharp\Assignment3\obj\Release\net9.0\refint\Assignment3.dll
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.pdb
+D:\C Sharp\Assignment3\obj\Release\net9.0\Assignment3.genruntimeconfig.cache
+D:\C Sharp\Assignment3\obj\Release\net9.0\ref\Assignment3.dll
